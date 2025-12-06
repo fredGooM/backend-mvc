@@ -3,10 +3,11 @@ const Task = require("../models/Task");
 
 exports.getAllTasks = async (req, res) => {
   try {
+    // Get tache principale
     const tasks = await Task.findAll();
     res.json(tasks);
   } catch (err) {
-    console.error("Erreur getAllTasks :", err);
+    console.error("Erreurs getAllTasks :", err);
     res.status(500).json({ error: "Erreur serveur" });
   }
 };
