@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToDo List MVC - PostgreSQL</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <header class="app-header">
+      <h1>Ma ToDo List (MVC)</h1>
+      <p>Node.js + Express + PostgreSQL + MVC</p>
+    </header>
+
+    <main>
+      <section class="add-task-section">
+        <h2>Ajouter une tâche</h2>
+        <div class="add-task-form">
+          <input
+            type="text"
+            id="task-title"
+            placeholder="Titre de la tâche..."
+          />
+          <button id="add-task-btn">Ajouter</button>
+        </div>
+      </section>
+
+      <section class="tasks-section">
+        <div class="tasks-header">
+          <h2>Mes tâches</h2>
+          <button id="refresh-btn" class="secondary-btn">Rafraîchir</button>
+        </div>
+        <p id="status" class="status-text"></p>
+        <ul id="tasks-list" class="tasks-list"></ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
